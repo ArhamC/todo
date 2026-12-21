@@ -1,0 +1,8 @@
+[package]
+name = "todo"
+version = "0.1.0"
+edition = "2021"
+
+# No external crates: everything uses Rust's standard library,
+# so this builds offline and keeps the code easy to follow.
+[dependencies]

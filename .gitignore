@@ -1,0 +1,5 @@
+# Build output from cargo
+/target
+
+# Your personal task list (created when you run the app)
+todos.txt
